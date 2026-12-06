@@ -9,7 +9,8 @@ Curated list of awesome personal branding tools and resources 🕶 🎨 🛠
 
 ## Design
 [Adobe Spark](https://spark.adobe.com/) - Create impactful social graphics  
-[Frontify](https://frontify.com/styleguide) - Create beautiful style guides
+[Frontify](https://frontify.com/styleguide) - Create beautiful style guides  
+[Kling AI](https://kling.ai/) - Create AI-generated personal brand videos, demo reels, and visual graphics from prompts or screenshots
 
 ## Logos
 [Free minimal logos](http://freeminimallogos.com/) - Minimal logos
